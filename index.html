@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KING GNU</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Segoe UI',Arial,sans-serif;
+color:#fff;
+min-height:100vh;
+background:url('https://files.catbox.moe/abc123.jpg') no-repeat center center fixed;
+background-size:cover;
+background-attachment:fixed;
+}
+
+.overlay{
+min-height:100vh;
+background:rgba(0,0,0,0.75);
+backdrop-filter:blur(3px);
+padding:3rem 1.5rem;
+display:flex;
+flex-direction:column;
+}
+
+header{
+text-align:center;
+padding:3rem 0 2rem;
+text-shadow:0 4px 12px rgba(0,0,0,0.9);
+}
+
+h1{
+font-size:clamp(2.5rem,8vw,6rem);
+font-weight:900;
+letter-spacing:0.25em;
+color:#ff0044;
+text-shadow:0 0 25px rgba(255,0,68,0.6);
+}
+
+section{
+max-width:1000px;
+margin:0 auto 5rem;
+}
+
+h2{
+font-size:2.2rem;
+margin-bottom:1.5rem;
+padding-left:1rem;
+border-left:6px solid #ff0044;
+font-weight:700;
+}
+
+p,ul{
+font-size:1.15rem;
+line-height:1.8;
+opacity:0.95;
+}
+
+ul{
+list-style:none;
+padding-left:1.2rem;
+}
+
+ul li{
+margin:0.8rem 0;
+position:relative;
+padding-left:1.8rem;
+}
+
+ul li::before{
+content:"→";
+color:#ffcc00;
+position:absolute;
+left:0;
+font-weight:bold;
+}
+
+.songs{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:1.8rem;
+margin-top:2rem;
+}
+
+.song-card{
+background:rgba(30,30,30,0.82);
+border-radius:12px;
+padding:1.8rem;
+border:1px solid rgba(255,0,68,0.18);
+backdrop-filter:blur(6px);
+transition:all 0.3s;
+}
+
+.song-card:hover{
+transform:translateY(-8px);
+border-color:#ff0044;
+box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+.song-card h3{
+color:#ffcc00;
+margin-bottom:1rem;
+font-size:1.5rem;
+}
+
+footer{
+text-align:center;
+padding:4rem 0 2rem;
+font-size:0.95rem;
+opacity:0.7;
+border-top:1px solid rgba(255,255,255,0.1);
+}
+
+@media (max-width:600px){
+h1{
+font-size:3.5rem;
+letter-spacing:0.18em;
+}
+
+.overlay{
+padding:2.5rem 1rem;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+<h1>KING GNU</h1>
+</header>
+
+<section>
+<h2>밴드 소개</h2>
+
+<p>
+King Gnu는 일본의 4인조 록 밴드로,<br>
+록, 힙합, R&B, 재즈를 자유롭게 넘나드는<br>
+가장 독창적이고 중독성 있는 사운드를 만들어낸다.
+</p>
+
+<ul>
+<li>常田大希 (Tsuneta Daiki) — 보컬 / 기타 / 프로듀싱</li>
+<li>井口理 (Iguchi Satoru) — 보컬 / 키보드</li>
+<li>新井和輝 (Arai Kazuki) — 베이스</li>
+<li>勢喜遊 (Seki Yu) — 드럼</li>
+</ul>
+</section>
+
+<section>
+
+<h2>대표곡</h2>
+
+<div class="songs">
+
+<div class="song-card">
+<h3>白日 (Hakujitsu)</h3>
+<ul>
+<li>2019년 발매</li>
+<li>King Gnu 최대 히트곡</li>
+<li>스트리밍 5억 회 이상</li>
+</ul>
+</div>
+
+<div class="song-card">
+<h3>逆夢 (Gyakumu)</h3>
+<ul>
+<li>주술회전 0 엔딩 테마</li>
+<li>Spotify 1억+ 스트리밍</li>
+<li>감정선 폭발 명곡</li>
+</ul>
+</div>
+
+<div class="song-card">
+<h3>SPECIALZ</h3>
+<ul>
+<li>주술회전 시부야 사변 OP</li>
+<li>Billboard Japan Hot 100 1위</li>
+<li>글로벌 바이럴 폭발</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+KING GNU Fan Page • 2026
+</footer>
+
+</div>
+
+</body>
+</html>
