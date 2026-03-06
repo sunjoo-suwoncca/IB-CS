@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KING GNU</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: #fff;
+      min-height: 100vh;
+      background: url('kinggnu.jpg') no-repeat center center fixed;
+      background-size: cover;
+      background-attachment: fixed;
+    }
+
+    .overlay {
+      min-height: 100vh;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(3px);
+      padding: 4rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      text-align: center;
+      padding: 5rem 0 3rem;
+      text-shadow: 0 4px 12px rgba(0,0,0,0.9);
+    }
+
+    h1 {
+      font-size: clamp(3.5rem, 12vw, 9rem);
+      font-weight: 900;
+      letter-spacing: 0.4em;
+      color: #ff0044;
+      text-shadow: 0 0 30px rgba(255,0,68,0.6);
+    }
+
+    section {
+      max-width: 1200px;
+      margin: 0 auto 5rem;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+      padding-left: 1rem;
+      border-left: 6px solid #ff0044;
+      font-weight: 700;
+    }
+
+    p, ul {
+      font-size: 1.15rem;
+      line-height: 1.8;
+      opacity: 0.95;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 1.2rem;
+    }
+
+    ul li {
+      margin: 0.8rem 0;
+      position: relative;
+      padding-left: 1.8rem;
+    }
+
+    ul li::before {
+      content: "→";
+      color: #ffcc00;
+      position: absolute;
+      left: 0;
+      font-weight: bold;
+    }
+
+    .songs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.8rem;
+      margin-top: 2rem;
+    }
+
+    .song-card {
+      background: rgba(30, 30, 30, 0.82);
+      border-radius: 12px;
+      padding: 1.8rem;
+      border: 1px solid rgba(255, 0, 68, 0.18);
+      backdrop-filter: blur(6px);
+      transition: all 0.3s;
+    }
+
+    .song-card:hover {
+      transform: translateY(-8px);
+      border-color: #ff0044;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+
+    .song-card h3 {
+      color: #ffcc00;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+
+    .song-card h3 a {
+      color: #ffcc00;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .song-card h3 a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 4rem 0 2rem;
+      font-size: 0.95rem;
+      opacity: 0.7;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 4.5rem; letter-spacing: 0.2em; }
+      .overlay { padding: 3rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="overlay">
+
+  <header>
+    <h1>KING GNU</h1>
+  </header>
+
+  <section>
+    <h2>밴드 소개</h2>
+    <p>
+      King Gnu는 일본의 4인조 록 밴드로,<br>
+      록, 힙합, R&B, 재즈를 자유롭게 넘나드는<br>
+      가장 독창적이고 중독성 있는 사운드를 만들어낸다.
+    </p>
+    <ul>
+      <li>常田大希 (Tsuneta Daiki) — 보컬 / 기타 / 프로듀싱</li>
+      <li>井口理 (Iguchi Satoru) — 보컬 / 키보드</li>
+      <li>新井和輝 (Arai Kazuki) — 베이스</li>
+      <li>勢喜遊 (Seki Yu) — 드럼</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>대표곡 (클릭하면 YouTube MV로 이동!)</h2>
+    <div class="songs">
+
+      <div class="song-card">
+        <h3><a href="https://www.youtube.com/watch?v=ony539T074w" target="_blank">白日 (Hakujitsu)</a></h3>
+        <ul>
+          <li>2019년 발매</li>
+          <li>King Gnu 최대 히트곡</li>
+          <li>Spotify 2.5억 회 이상</li>
+        </ul>
+      </div>
+
+      <div class="song-card">
+        <h3><a href="https://www.youtube.com/watch?v=fhzKLBZJC3w" target="_blank">SPECIALZ</a></h3>
+        <ul>
+          <li>2023년 발매</li>
+          <li>주술회전 시부야 사변 OP</li>
+          <li>Spotify 3.5억 회 이상, 글로벌 대박</li>
+        </ul>
+      </div>
+
+      <div class="song-card">
+        <h3><a href="https://www.youtube.com/watch?v=hm1na9R2uYA" target="_blank">一途 (Ichizu)</a></h3>
+        <ul>
+          <li>2021년 발매</li>
+          <li>주술회전 0 OP</li>
+          <li>Spotify 1.7억 회 이상</li>
+        </ul>
+      </div>
+
+      <div class="song-card">
+        <h3><a href="https://www.youtube.com/watch?v=M6gcoDN9jBc" target="_blank">逆夢 (Sakayume)</a></h3>
+        <ul>
+          <li>2021년 발매</li>
+          <li>주술회전 0 엔딩</li>
+          <li>Spotify 1.4억 회 이상</li>
+        </ul>
+      </div>
+
+      <div class="song-card">
+        <h3><a href="https://www.youtube.com/watch?v=MSv7NbfbtU8" target="_blank">飛行艇 (Hikoutei / 비행정)</a></h3>
+        <ul>
+          <li>2019년 싱글 발매</li>
+          <li>CEREMONY 앨범 수록 초기 명곡</li>
+          <li>YouTube 99M+ views, 자유로운 에너지 폭발</li>
+        </ul>
+      </div>
+
+      <div class="song-card">
+        <h3><a href="https://www.youtube.com/watch?v=zz2a9Q2Wru0" target="_blank">AIZO (애증)</a></h3>
+        <ul>
+          <li>2026년 1월 디지털 / 2월 싱글 발매</li>
+          <li>주술회전 사멸회유 전편 OP</li>
+          <li>최신 차트 1위, 빠른 스트리밍 상승 중</li>
+        </ul>
+      </div>
+
+      <div class="song-card">
+        <h3><a href="https://www.youtube.com/watch?v=gc0_Acq8dV4" target="_blank">どろん (Doron)</a></h3>
+        <ul>
+          <li>2020년 CEREMONY 앨범</li>
+          <li>중독성 강한 비트 명곡</li>
+          <li>팬들 최애곡</li>
+        </ul>
+      </div>
+
+      <div class="song-card">
+        <h3><a href="https://www.youtube.com/watch?v=XPUN-w543bc" target="_blank">Teenager Forever</a></h3>
+        <ul>
+          <li>2019년 발매</li>
+          <li>청춘 감성 폭발</li>
+          <li>라이브 필수곡</li>
+        </ul>
+      </div>
+
+      <div class="song-card">
+        <h3><a href="https://www.youtube.com/watch?v=L-Bzhpm8h0o" target="_blank">Prayer X</a></h3>
+        <ul>
+          <li>2018년 발매</li>
+          <li>Banana Fish ED</li>
+          <li>데뷔 초기 대표곡</li>
+        </ul>
+      </div>
+
+      <div class="song-card">
+        <h3><a href="https://www.youtube.com/watch?v=qIcIpSyHcyM" target="_blank">TWILIGHT!!!</a></h3>
+        <ul>
+          <li>2025년 발매</li>
+          <li>최근 싱글 히트 (명탐정 코난 테마)</li>
+          <li>라이브 셋리 단골</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>현재 기록</h2>
+    <ul>
+      <li>Spotify 총 스트리밍 24억 회 이상 (2026년 기준 계속 증가 중)</li>
+      <li>일본 최정상 록 밴드, 애니 타이업 연속 성공</li>
+      <li>CEN+RAL Tour 2026 진행 중 (내한 포함!)</li>
+    </ul>
+  </section>
+
+  <footer>
+    KING GNU Fan Page • 2026 • 선주님을 위한 페이지 😊
+  </footer>
+
+</div>
+
+</body>
+</html>
