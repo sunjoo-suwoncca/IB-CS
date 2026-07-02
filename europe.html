@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grossmünster Travel Guide</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8f9fa;
+color:#333;
+line-height:1.8;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(
+rgba(0,0,0,0.45),
+rgba(0,0,0,0.45)),
+url("https://www.rosotravel.com/storage/uploads/2025/07/SWZU033_Zurich%20Grossm%C3%BCnster%20Cathedral%20and%20Old%20Town%20Tour%20with%20Tickets_001_1200x800.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero-content h1{
+font-size:5rem;
+letter-spacing:4px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:1.5rem;
+margin-bottom:30px;
+}
+
+.hero-btn{
+display:inline-block;
+background:#0d6efd;
+color:white;
+padding:15px 30px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.hero-btn:hover{
+background:#0b5ed7;
+}
+
+/* Navigation */
+
+nav{
+background:#0d3b66;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+flex-wrap:wrap;
+}
+
+nav li{
+margin:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Section */
+
+section{
+padding:80px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+color:#0d3b66;
+font-size:2.2rem;
+}
+
+/* About */
+
+.about{
+max-width:1000px;
+margin:auto;
+text-align:center;
+font-size:1.1rem;
+}
+
+.feature-image{
+margin-top:40px;
+text-align:center;
+}
+
+.feature-image img{
+width:100%;
+max-width:1100px;
+height:600px;
+object-fit:cover;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Cards */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* Gallery */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+}
+
+.gallery-item{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.gallery-item img{
+width:100%;
+height:500px;
+object-fit:contain;
+background:#f5f5f5;
+}
+
+.gallery-item p{
+padding:15px;
+text-align:center;
+font-weight:bold;
+}
+
+/* Review */
+
+form{
+max-width:700px;
+margin:auto;
+}
+
+input,
+textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+button{
+background:#0d6efd;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.review-item{
+background:white;
+padding:15px;
+margin-top:15px;
+border-radius:10px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+
+footer{
+background:#0d3b66;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:3rem;
+}
+
+.hero-content p{
+font-size:1.1rem;
+}
+
+.feature-image img{
+height:350px;
+}
+
+.gallery-item img{
+height:350px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+
+<div class="hero-content">
+
+<h1>GROSSMÜNSTER</h1>
+
+<p>취리히를 대표하는 역사적 랜드마크</p>
+
+<a href="#about" class="hero-btn">Explore Zurich</a>
+
+</div>
+
+</header>
+
+<nav>
+
+<ul>
+<li><a href="#about">소개</a></li>
+<li><a href="#history">역사</a></li>
+<li><a href="#attractions">볼거리</a></li>
+<li><a href="#gallery">갤러리</a></li>
+<li><a href="#reviews">후기</a></li>
+</ul>
+
+</nav>
+
+<section id="about">
+
+<h2>그로스뮌스터 소개</h2>
+
+<div class="about">
+
+<p>
+그로스뮌스터(Grossmünster)는 스위스 취리히를 대표하는 로마네스크 양식의 교회로,
+12세기에 건축되었습니다. 스위스 종교개혁의 중심지였으며,
+울리히 츠빙글리가 활동했던 역사적인 장소입니다.
+특징적인 쌍둥이 탑은 취리히의 상징으로 자리 잡고 있으며
+전망대에서는 리마트강과 취리히 구시가지를 한눈에 감상할 수 있습니다.
+</p>
+
+</div>
+
+<div class="feature-image">
+
+<img
+src="https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2F4031a111-bcc6-43de-a06d-82c640ce405a%2Ff7b8ae3c-2ba9-4acc-9279-a8dae2ecfeaa%2FUntitled.png&blockId=7b047fea-8bf4-42ff-9818-101eeb098f7a"
+alt="그로스뮌스터 전경">
+
+</div>
+
+</section>
+
+<section id="history">
+
+<h2>역사</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>12세기 건축</h3>
+<p>
+현재의 그로스뮌스터는 12세기에 건설되었으며
+중세 로마네스크 건축양식을 잘 보여주는 대표적인 건축물입니다.
+</p>
+</div>
+
+<div class="card">
+<h3>종교개혁의 중심</h3>
+<p>
+16세기 울리히 츠빙글리가 이곳에서 활동하며
+스위스 종교개혁을 이끌었습니다.
+</p>
+</div>
+
+<div class="card">
+<h3>취리히의 상징</h3>
+<p>
+현재는 취리히를 대표하는 관광 명소로서
+매년 수많은 관광객이 방문하고 있습니다.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="attractions">
+
+<h2>주요 볼거리</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>카를스투름 전망대</h3>
+<p>
+187개의 계단을 오르면 리마트강과 취리히 구시가지의 아름다운 전경을 감상할 수 있습니다.
+</p>
+</div>
+
+<div class="card">
+<h3>스테인드글라스</h3>
+<p>
+예술가 지그마어 폴케가 제작한 아름다운 스테인드글라스를 감상할 수 있습니다.
+</p>
+</div>
+
+<div class="card">
+<h3>지하묘지</h3>
+<p>
+초기 교회의 흔적과 역사를 살펴볼 수 있는 유서 깊은 공간입니다.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2>그로스뮌스터 갤러리</h2>
+
+<div class="gallery">
+
+<div class="gallery-item">
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/b/bf/Grossmunster_church.jpg"
+alt="리마트 강에서 바라본 그로스뮌스터">
+<p>리마트 강에서 바라본 그로스뮌스터</p>
+</div>
+
+<div class="gallery-item">
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/0/05/Grossm%C3%BCnster_Z%C3%BCrich.jpg"
+alt="그로스뮌스터 외관">
+<p>취리히를 대표하는 그로스뮌스터 외관</p>
+</div>
+
+<div class="gallery-item">
+<img
+src="https://www.telltrip.com/wp-content/uploads/2024/12/677_3348_4337.png"
+alt="그로스뮌스터 내부">
+<p>역사와 예술이 살아있는 내부 공간</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="reviews">
+
+<h2>방문 후기</h2>
+
+<form id="reviewForm">
+
+<input
+type="text"
+id="name"
+placeholder="이름을 입력하세요"
+required>
+
+<textarea
+id="review"
+rows="5"
+placeholder="방문 후기를 작성해주세요"
+required></textarea>
+
+<button type="submit">
+후기 등록
+</button>
+
+</form>
+
+<div id="reviewList"></div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Central Christian Academy | Grossmünster Travel Guide | Zurich, Switzerland
+</p>
+
+</footer>
+
+<script>
+
+const form = document.getElementById("reviewForm");
+const reviewList = document.getElementById("reviewList");
+
+form.addEventListener("submit", function(e){
+
+e.preventDefault();
+
+const name = document.getElementById("name").value;
+const review = document.getElementById("review").value;
+
+const div = document.createElement("div");
+
+div.classList.add("review-item");
+
+div.innerHTML =
+"<strong>" + name + "</strong><br>" + review;
+
+reviewList.prepend(div);
+
+form.reset();
+
+});
+
+</script>
+
+</body>
+</html>
+
